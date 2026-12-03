@@ -1,1 +1,1 @@
-print("Hello Git,update test")
+print("hello")
